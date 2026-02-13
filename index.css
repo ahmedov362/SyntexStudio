@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(14, 14, 14);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+ul {
+  list-style: none;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px;
+}
+header {
+  background-color: black;
+}
+/* А вот контейнеру даем суперсилу */
+header .container {
+  display: flex;
+  justify-content: space-between; /* Разносит Лого и Меню по краям */
+  align-items: center;
+}
+.logo {
+  font-size: xx-large;
+  color: #00ff41;
+  display: flex;
+  justify-content: right;
+}
+nav ul {
+  display: flex;
+  gap: 30px;
+}
+a:hover {
+  color: green;
+  text-decoration: underline;
+}
+.hero {
+  height: 90vh;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("img/photo-1555066931-4365d14bab8c.avif");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+.hero-content {
+  max-width: 590px;
+}
+.hero h1 {
+  margin-bottom: 20px;
+  font-size: 3rem;
+}
+.hero p {
+  font-size: 18px;
+  color: #ccc;
+  padding-bottom: 30px;
+  margin-bottom: 20px;
+}
+.btn {
+  display: inline-block;
+  background-color: #00d435;
+  color: black;
+  border-radius: 5px;
+  padding: 10px 15px;
+  font-size: x-large;
+  transition: 0.5s;
+}
+.btn:hover {
+  color: wheat;
+  text-decoration: none;
+}
+.services {
+  padding: 50px 0px;
+  background-color: #1a1a1a;
+}
+.services h2 {
+  text-align: center;
+  font-size: 36px;
+  padding-bottom: 40px;
+}
+.services-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.service-card {
+  background-color: #222;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid #333;
+  transition: 0.3s;
+}
+.service-card:hover {
+  transform: translateY(-10px);
+  border-color: #00ff41;
+}
+.icon {
+  font-size: 50px;
+  padding-bottom: 20px;
+}
+.contact {
+  padding: 50px 0;
+  text-align: center;
+}
+.contact h2 {
+    text-align: center; /* Строго по центру */
+    margin-bottom: 30px; /* Отступ до формы */
+    font-size: 36px;
+}
+form {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+input{
+  background-color: #222;
+  border: 1px solid #444;
+  color: #fff;
+  padding: 16px;
+  border-radius: 5px;
+  font-size: 16px;
+/* Хак против белого фона автозаполнения */
+
+}
+input:focus {
+  outline: none;
+  border-color: #00ff41;
+}
+textarea {
+  background-color: #222;
+  border: 1px solid #444;
+  color: #fff;
+  padding: 16px;
+  border-radius: 5px;
+  font-size: 16px;
+  resize: vertical;
+}
+textarea:focus {
+  outline: none;
+  border-color: #00ff41;
+}
+button.btn {
+    border: none;       /* Убираем серую стандартную рамку */
+    cursor: pointer;    /* Курсор-палец */
+    width: 100%;        /* Пусть кнопка будет широкой, на всю форму */
+    margin-top: 10px;   /* Отступ от текстового поля */
+    font-family: inherit; /* Чтобы шрифт был такой же, как везде */
+}
+footer {
+  background-color: black;
+  padding: 20 20;
+}
+footer p {
+  color: #777;
+  text-align: center;
+  font-size: small;
+}
+@media (max-width: 768px) {
+  .services-grid {
+    flex-direction: column;
+  }
+  header .container {
+    flex-direction: column;
+    gap: 20px;
+  }
+  nav ul {
+    font-size: 17px;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+textarea:-webkit-autofill {
+  -webkit-text-fill-color: white;
+  -webkit-box-shadow: 0 0 0px 1000px #222 inset;
+  transition: background-color 5000s ease-in-out 0s;
+}

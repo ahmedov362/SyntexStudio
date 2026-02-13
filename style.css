@@ -1,0 +1,112 @@
+/* Настройки для всей страницы */
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: rgb(5, 5, 5);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+/* Контейнер */
+
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/* Форма */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 40px; /* Немного увеличил для удобства */
+  border-radius: 8px;
+  border: 1px solid #444;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 0 15px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #15ff00;
+  box-shadow: 0 0 5px rgba(21, 255, 0, 0.2);
+}
+
+/* Общие стили кнопок */
+button {
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease; /* Плавность для всех изменений */
+}
+
+.registration {
+  height: 45px;
+  width: 100%;
+  background-color: #15ff00;
+  color: black;
+  font-weight: bold;
+  font-size: 18px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.registration:hover {
+  background-color: white;
+  transform: scale(1.02); /* Легкое увеличение при наведении */
+}
+
+.login {
+  background-color: transparent;
+  color: #15ff00;
+  font-size: 16px;
+  margin-top: 10px;
+  padding: 5px 10px;
+}
+
+.login:hover {
+  color: #00bfff;
+  text-decoration: underline;
+  transform: translateY(-3px); /* Уменьшил прыжок, чтобы было аккуратнее */
+}
+/* 1. Создаем саму анимацию */
+@keyframes neon-pulse {
+  0% {
+    box-shadow: rgba(21, 255, 0, 0.4) 0px 15px 50px 0px;
+  }
+  50% {
+    box-shadow: rgba(21, 255, 0, 0.7) 0px 15px 70px 10px; /* Свечение усиливается */
+  }
+  100% {
+    box-shadow: rgba(21, 255, 0, 0.4) 0px 15px 50px 0px;
+  }
+}
+
+/* 2. Применяем её к контейнеру */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: black;
+  width: 320px;
+  padding: 30px 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(21, 255, 0, 0.13);
+  
+  /* Подключаем анимацию: название, длительность, бесконечно, плавно */
+  animation: neon-pulse 3s infinite ease-in-out;
+}
